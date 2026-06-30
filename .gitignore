@@ -1,0 +1,77 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Environment variables
+.env
+.env.*
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.coverage
+.coverage.*
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+.cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python type checker
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Linter cache
+.ruff_cache/
+
+# Logs
+*.log
+
+# SQLite databases
+*.sqlite3
+db.sqlite3
+
+# Temporary files
+*.tmp
+*.temp
+
+# Media uploads (optional)
+media/
+
+# Static files (optional for Django)
+staticfiles/
+
+# Secret files
+*.pem
+*.key
+
+# PyInstaller
+*.spec
